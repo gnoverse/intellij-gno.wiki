@@ -1,5 +1,3 @@
-# Features
-
 This document describes the features supported by this extension.
 
 ## Table of Contents
