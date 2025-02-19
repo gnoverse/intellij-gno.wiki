@@ -1,4 +1,5 @@
-Welcome to the intellij-gno wiki!
+Welcome to the VSCode Gno Wiki!
 
+### Docs
 
-* [Overview of Extension Features]()
+* [Overview of Extension Features](Features.md)
