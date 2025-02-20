@@ -1,4 +1,4 @@
-Welcome to the VSCode Gno Wiki!
+Welcome to the Wiki!
 
 ### Docs
 
